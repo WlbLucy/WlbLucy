@@ -34,11 +34,17 @@ I design tools around small frustrations. ShiGuang started with a question I kep
 | Company | Team | Role | Dates |
 | --- | --- | --- | --- |
 | <img src="assets/meituan.com.png" width="22" align="absmiddle" alt=""> **Meituan** | Hotels & Homestays | Strategy Operations Intern | May – Sep 2026 |
+| <img src="assets/ctrip.png" width="22" align="absmiddle" alt=""> **Ctrip** | Tourism · Business Risk | Strategy Operations Intern | Nov 2025 – Mar 2026 |
 | <img src="assets/byte.png" width="22" align="absmiddle" alt=""> **ByteDance** | TikTok Photo Posts | Product Operations Intern | Apr – Jul 2025 |
+| <img src="assets/questionai.png" width="22" align="absmiddle" alt=""> **Zuoyebang** | User Products · [Question AI](https://www.questionai.com/) | Product Intern | Sep 2023 – Jan 2024 |
 
 **Meituan** · Built an AI agent workflow to select hotel packages for promotions and defined checks for price, discount and past sales.
 
+**Ctrip** · Helped standardize fund transfers for contract renewals across 100+ projects in five regions. Built a bulk ticket review dashboard and verified competitors’ distribution agreements to track market share at tourist attractions.
+
 **TikTok** · Turned subjective judgments about what makes a post feel authentic into annotation guidelines, LLM prompts and evaluation datasets for content recommendations.
+
+**Zuoyebang** · Structured and reviewed about 1,000 math problems in LaTeX, separating questions, hints and answers. Compared pricing, solution steps and error feedback across Mathway and other educational apps.
 
 ## 🍆 Selected projects
 

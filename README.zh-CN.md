@@ -34,11 +34,17 @@
 | 公司 | 业务 | 岗位 | 时间 |
 | --- | --- | --- | --- |
 | <img src="assets/meituan.com.png" width="22" align="absmiddle" alt=""> **美团** | 酒店民宿 | 策略运营实习生 | 2026.05 – 2026.09 |
+| <img src="assets/ctrip.png" width="22" align="absmiddle" alt=""> **携程** | 旅游事业群 · 业务风控组 | 策略运营实习生 | 2025.11 – 2026.03 |
 | <img src="assets/byte.png" width="22" align="absmiddle" alt=""> **字节跳动** | TikTok 图文产品 | 产品运营实习生 | 2025.04 – 2025.07 |
+| <img src="assets/questionai.png" width="22" align="absmiddle" alt=""> **作业帮** | 用户产品中心 · [Question AI](https://www.questionai.com/) | 产品实习生 | 2023.09 – 2024.01 |
 
 **美团** · 把酒店套餐大促选品流程做成 AI Agent 可执行的 Skill，并根据价格、折扣和历史销量等信息设计结果校验规则。
 
+**携程** · 参与采购风控，推动 5 个大区、100 多个项目的续签资金转移流程标准化。搭建包票审核汇总表，核实竞对总代数据，支持景区市占率监测。
+
 **TikTok** · 拆解图文内容的“真人感”，把主观判断转化为标注规则、模型提示词和评估数据集，支持推荐策略迭代。
+
+**作业帮** · 用 LaTeX 将约 1,000 道数学题拆分为题目、提示和答案并逐题审核。调研 Mathway 等海外教育产品，比较定价、解题步骤和出错时的反馈。
 
 ## 🍆 精选项目
 

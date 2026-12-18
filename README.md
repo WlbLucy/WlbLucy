@@ -4,7 +4,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-I’m joining **Weidian** in **April 2027** as a **Product Designer**. I’m currently studying knowledge tracing as a master’s student in Educational Technology at East China Normal University.
+I’m currently studying knowledge tracing as a master’s student in Educational Technology at East China Normal University.
 
 I design tools around small frustrations. ShiGuang started with a question I kept asking after a shoot. How do I narrow hundreds of photos down to nine and arrange them in a grid?
 

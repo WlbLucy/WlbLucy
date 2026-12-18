@@ -1,16 +1,69 @@
-## Hi there 👋
+# Lucy · 顾秀中
 
-<!--
-**WlbLucy/WlbLucy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Product design · AI & Education](assets/title.svg)
 
-Here are some ideas to get you started:
+English · [简体中文](README.zh-CN.md)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m joining **Weidian** in **April 2027** as a **Product Designer**. I’m currently studying knowledge tracing as a master’s student in Educational Technology at East China Normal University.
+
+I design tools around small frustrations. ShiGuang started with a question I kept asking after a shoot. How do I narrow hundreds of photos down to nine and arrange them in a grid?
+
+[Learning research](https://github.com/WlbLucy/ahs-kt) · [Photography tool](https://github.com/WlbLucy/ShiGuang) · [Digital garden](https://github.com/WlbLucy/qiezi-garden)
+
+## 🎓 Education
+
+| University | Degree | Dates |
+| --- | --- | --- |
+| <img src="assets/ecnu.png" width="22" align="absmiddle" alt=""> **East China Normal University** | M.S. in Educational Technology | Sep 2024 – Jul 2027 (expected) |
+| <img src="assets/blcu.edu.cn.png" width="22" align="absmiddle" alt=""> **Beijing Language and Culture University** | B.Eng. in Digital Media Technology | Sep 2020 – Jul 2024 |
+
+**Ranked 1st of 44** in my undergraduate major · National Scholarship · Beijing Outstanding Graduate
+
+<details>
+<summary>More honors & competitions</summary>
+
+- Graduate Academic Scholarship, East China Normal University
+- Honorable Mention, Mathematical Contest in Modeling
+- National Third Prize and Beijing First Prize, Chinese Collegiate Computing Competition
+- Beijing Second Prize, Challenge Cup
+
+</details>
+
+## 💼 Internships
+
+| Company | Team | Role | Dates |
+| --- | --- | --- | --- |
+| <img src="assets/meituan.com.png" width="22" align="absmiddle" alt=""> **Meituan** | Hotels & Homestays | Strategy Operations Intern | May – Sep 2026 |
+| <img src="assets/byte.png" width="22" align="absmiddle" alt=""> **ByteDance** | TikTok Photo Posts | Product Operations Intern | Apr – Jul 2025 |
+
+**Meituan** · Built an AI agent workflow to select hotel packages for promotions and defined checks for price, discount and past sales.
+
+**TikTok** · Turned subjective judgments about what makes a post feel authentic into annotation guidelines, LLM prompts and evaluation datasets for content recommendations.
+
+## 🍆 Selected projects
+
+### [ShiGuang · 拾光](https://github.com/WlbLucy/ShiGuang) · A macOS photo picker
+
+Pick up to nine photos, pin your favorites in place and let the app arrange the rest using brightness, color and face positions.
+
+[View interface](https://github.com/WlbLucy/ShiGuang/blob/HEAD/docs/preview.png) · `SwiftUI` `Vision`
+
+### [AHS-KT](https://github.com/WlbLucy/ahs-kt) · Knowledge tracing
+
+Two students get the same answer right. One needs three hints. What can that difference tell us about mastery? I explore how attempts, hints and response speed complement question difficulty in knowledge tracing.
+
+[Experiment notes](https://github.com/WlbLucy/ahs-kt/blob/HEAD/reports/2026-11-23/README.md) · `Python` `PyTorch`
+
+### [Qiezi Garden · 茄子的池边小院](https://github.com/WlbLucy/qiezi-garden) · Personal website
+
+An ink-wash garden for my work, reading notes and film journal. The site respects reduced-motion preferences.
+
+## ✍️ Writing & video
+
+On Xiaohongshu, I share experiments with AI agents, notes on knowledge tracing papers, tips for making research figures and the story behind ShiGuang.
+
+**Xiaohongshu** · 1,643 followers · ~40,000 likes and saves (December 2026)
+
+**Tools** · Python, SQL, R, SPSS, Figma, Photoshop, Claude Code, Codex
+
+[![Python, PyTorch, MySQL, R, Figma, Photoshop, Swift](assets/tools.svg)](https://skillicons.dev)

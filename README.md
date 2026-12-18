@@ -70,28 +70,6 @@ On Xiaohongshu, I share experiments with AI agents, notes on knowledge tracing p
 
 **Xiaohongshu** · 1,643 followers · ~40,000 likes and saves (December 2026)
 
-## 🧰 Toolkit
+**Tools** · Python, SQL, R, SPSS, Figma, Photoshop, Claude Code, Codex
 
-### AI & Agents
-
-![ChatGPT, Claude, Gemini, DeepSeek, Claude Code, Codex, GitHub Copilot, Coze, Dify, OpenClaw, Manus, Kimi, 豆包](assets/toolkit-1.png)
-
-### Product & Design
-
-![Figma, Axure, 墨刀, 即时设计, Photoshop, Procreate, Canva, Blender, XMind, ProcessOn](assets/toolkit-2.png)
-
-### Generative AI & Creative Tools
-
-![Midjourney, ComfyUI, 即梦, GPT Image, Nano Banana, 剪映, Premiere, After Effects](assets/toolkit-3.png)
-
-### Programming
-
-![Python, R, C, C++, HTML, CSS, Node.js, Tailwind CSS, Git, GitHub, VS Code, PyCharm, Jupyter](assets/toolkit-4.png)
-
-### Data & Research
-
-![PyTorch, TensorFlow, Pandas, NumPy, Matplotlib, MySQL, Hive, SQL, SPSS, MATLAB, Power BI, Excel, LaTeX, Overleaf, Zotero](assets/toolkit-5.png)
-
-### Productivity
-
-![飞书, 钉钉, Word, Excel, PowerPoint, WPS, 腾讯文档, Google Workspace](assets/toolkit-6.png)
+[![Python, PyTorch, MySQL, R, Figma, Photoshop, Swift, Blender, VS Code, Git](assets/tools.svg)](https://skillicons.dev)

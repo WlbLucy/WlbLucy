@@ -70,6 +70,28 @@
 
 **小红书** · 1,643 位粉丝 · 约 4 万次获赞与收藏（2026 年 12 月）
 
-**常用工具** · Python、SQL、R、SPSS、Figma、Photoshop、Claude Code、Codex
+## 🧰 常用工具
 
-[![Python, PyTorch, MySQL, R, Figma, Photoshop, Swift](assets/tools.svg)](https://skillicons.dev)
+### 人工智能与智能体
+
+![ChatGPT, Claude, Gemini, DeepSeek, Claude Code, Codex, GitHub Copilot, Coze, Dify, OpenClaw, Manus, Kimi, 豆包](assets/toolkit-1.png)
+
+### 产品与设计
+
+![Figma, Axure, 墨刀, 即时设计, Photoshop, Procreate, Canva, Blender, XMind, ProcessOn](assets/toolkit-2.png)
+
+### 生成式创作与剪辑
+
+![Midjourney, ComfyUI, 即梦, GPT Image, Nano Banana, 剪映, Premiere, After Effects](assets/toolkit-3.png)
+
+### 编程开发
+
+![Python, R, C, C++, HTML, CSS, Node.js, Tailwind CSS, Git, GitHub, VS Code, PyCharm, Jupyter](assets/toolkit-4.png)
+
+### 数据与科研
+
+![PyTorch, TensorFlow, Pandas, NumPy, Matplotlib, MySQL, Hive, SQL, SPSS, MATLAB, Power BI, Excel, LaTeX, Overleaf, Zotero](assets/toolkit-5.png)
+
+### 效率与协作
+
+![飞书, 钉钉, Word, Excel, PowerPoint, WPS, 腾讯文档, Google Workspace](assets/toolkit-6.png)

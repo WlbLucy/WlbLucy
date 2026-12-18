@@ -1,7 +1,8 @@
 # Lucy · 顾秀中
 
-![Product design · AI & Education]
-English · [简体中文](README.zh-CN.md)(assets/title.svg)
+![Product design · AI & Education](assets/title.svg)
+
+English · [简体中文](README.zh-CN.md)
 
 I’m currently studying knowledge tracing as a master’s student in Educational Technology at East China Normal University.
 

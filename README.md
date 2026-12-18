@@ -17,7 +17,7 @@ I design tools around small frustrations. ShiGuang started with a question I kep
 | <img src="assets/ecnu.png" width="22" align="absmiddle" alt=""> **East China Normal University** | M.S. in Educational Technology | Sep 2024 – Jul 2027 (expected) |
 | <img src="assets/blcu.edu.cn.png" width="22" align="absmiddle" alt=""> **Beijing Language and Culture University** | B.Eng. in Digital Media Technology | Sep 2020 – Jul 2024 |
 
-**Ranked 1st of 44** in my undergraduate major · National Scholarship · Beijing Outstanding Graduate
+Ranked 1st in my undergraduate major · National Scholarship · Beijing Outstanding Graduate
 
 <details>
 <summary>More honors & competitions</summary>
